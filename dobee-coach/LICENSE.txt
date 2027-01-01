@@ -1,0 +1,43 @@
+DOBEE COACH LICENSE
+Personal use only. All rights reserved.
+
+Copyright (c) 2027 Cambridge Jenkins IV
+
+"Dobee Coach" means everything in this repo: the skill, the text version, the ZIP file and the docs.
+
+Dobee Coach is FREE to use, but it is not open source. By using it, you agree to these rules.
+
+
+WHAT YOU CAN DO
+
+1. Download Dobee Coach from the official repo:
+   https://github.com/wordsintomoney/dobee-coach
+2. Add it to your own AI accounts and use it for your own personal goals, along with the Dobee app.
+3. Make only the copies you need to do that, like the file you download and the copy you upload to your AI.
+4. Share the link to the official repo with anyone you like.
+
+The goals and plans you make with Dobee Coach are yours.
+
+
+WHAT YOU CAN'T DO
+
+Unless you have written permission from Cambridge Jenkins IV first, you may not:
+
+1. Give, send, post or upload the files, or any part of them, to anyone else. Share the link instead.
+2. Put the files in another repo, website, app, skill library, marketplace, course, bundle or AI product.
+3. Sell it, rent it, or use it for a business, for clients or for any paid service.
+4. Share a changed, translated or renamed version, or something built from it.
+5. Remove the copyright notice or these rules, or say you made it.
+
+
+GITHUB
+
+GitHub's own terms let GitHub users view and fork public repos on GitHub. This license does not take that away. It also does not give you any extra rights to a fork. You still may not use a fork to share, change or hand out Dobee Coach outside of what GitHub's terms allow.
+
+
+OTHER THINGS TO KNOW
+
+- This license covers Dobee Coach only. Common Sense Max and the Dobee app are separate.
+- If you break these rules, your permission to use Dobee Coach ends, and you must delete your copies.
+- Dobee Coach is provided "as is", with no promises or warranties of any kind. It is not medical, legal, money or mental health advice. As far as the law allows, Cambridge Jenkins IV is not responsible for any loss or harm that comes from using it.
+- All rights not clearly given here are kept by Cambridge Jenkins IV.

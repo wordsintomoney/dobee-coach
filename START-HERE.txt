@@ -1,0 +1,102 @@
+DOBEE COACH: START HERE
+
+Dobee Coach helps you turn "I should really..." into a goal with small steps. It runs inside the AI you already use, like Claude, ChatGPT or Manus. You plan there. Then you put the plan in Dobee and track it.
+
+
+PRIVACY: READ THIS FIRST
+
+Dobee keeps your stuff locked on your own device. The people who make Dobee can't read it.
+
+The coach is different. It does not run inside Dobee. What you type to the coach goes to the company that runs your AI, and that company's privacy rules apply. Dobee has no control over that.
+
+So when you talk to the coach:
+- Leave out full names, account numbers and passwords.
+- Leave out anything you wouldn't want a company to store.
+- NEVER paste your 24 Dobee recovery words or your Dobee backup file.
+- Look in your AI's settings. Many let you delete chats or stop your chats from being used for training.
+
+The coach can't see or open your Dobee app. Your plan only gets into Dobee when you type it in.
+
+
+YOU NEED TWO THINGS
+
+They work best as a team. Dobee Coach knows how to coach. Common Sense Max keeps the AI honest, clear and simple.
+
+1. Dobee Coach: the files that came with this note.
+   - dobee-coach.zip (for AIs that take skills. Don't unzip it.)
+   - dobee-coach.txt (the same coach as plain text, for everything else)
+
+2. Common Sense Max, which is FREE:
+   - ZIP: https://github.com/wordsintomoney/common-sense-max/raw/main/common-sense-max.zip
+   - Text: https://github.com/wordsintomoney/common-sense-max/raw/main/common-sense-max/SKILL.md
+
+
+CLAUDE (FREE and paid plans)
+
+1. Open Settings, then Capabilities. Turn on "Code execution and file creation". (It may be called "Create and edit files".)
+2. Click Plugins in the sidebar, click Add, then Upload plugin. Pick dobee-coach.zip.
+   If your sidebar says Customize instead: click Customize, then Skills, then +, then Create skill, then Upload a skill.
+3. Do step 2 again with common-sense-max.zip.
+4. Make sure both are turned on.
+
+
+MANUS
+
+1. Click Skills in the left menu.
+2. Click + Add in the top right corner, then Upload a skill.
+3. Add dobee-coach.zip. Then do it again with common-sense-max.zip.
+4. In your chat, type / and pick dobee-coach.
+
+
+CHATGPT
+
+1. Click Plugins in the sidebar, then click the Skills tab.
+2. Click Add, then Upload from your computer. Pick dobee-coach.zip.
+3. Do step 2 again with common-sense-max.zip.
+
+Don't see a Skills tab? Some accounts may not have it yet. Use a Project instead:
+
+1. Make a new project. Name it Dobee Coach.
+2. Open the project's instructions. Paste in everything from dobee-coach.txt, and save.
+   If it says the text is too long, add dobee-coach.txt to the project as a file. Then paste this into the instructions instead: "Follow the file dobee-coach.txt in every chat."
+3. Add the Common Sense Max text file to the project's files.
+4. Start your chats inside that project.
+
+
+MUSE AND ANY OTHER AI
+
+If it has a place to upload skills, add both ZIPs.
+If it doesn't, start a chat, attach dobee-coach.txt and the Common Sense Max text file, and say: "Follow both of these files."
+
+
+TRY IT
+
+Say: "Use Dobee Coach. Help me pick a goal and make a plan for Dobee."
+
+Answer its questions. At the end you get a Dobee card. Open Dobee, tap Goals, and type it in.
+
+Come back any time and say: "Check in with me on my goal."
+
+DOBEE LINKS
+
+Use Dobee (it's FREE): https://dobee-ydev.netlify.app
+About Dobee: https://hellodobee.com
+Tester's guide: https://dobee-ydev.netlify.app/guide/
+Tester's guide, plain text: https://dobee-ydev.netlify.app/Dobee-Testers-Guide.txt
+Tester survey (about 3 minutes): https://dobee-ydev.netlify.app/survey/
+Buy Me A Coffee (if you'd like to support Dobee): https://buymeacoffee.com/cjenkinsiv
+Common Sense Max: https://github.com/wordsintomoney/common-sense-max
+
+
+YOUR RIGHTS
+
+Dobee Coach is FREE for your own personal use, along with the Dobee app. Please don't repost it, hand out the files, sell it, or share a changed version.
+
+Want to share it with a friend? Send them this link, so they get it straight from the source:
+https://github.com/wordsintomoney/dobee-coach
+
+The full rules are in LICENSE.txt at that link.
+(c) 2027 Cambridge Jenkins IV. All rights reserved.
+
+
+Do it and get it done with Dobee!
